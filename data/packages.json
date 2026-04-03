@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "destination": "Goa Beach Escape",
+    "location": "Goa, India",
+    "days": 4,
+    "price": 12999,
+    "rating": 4.7,
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80",
+    "description": "Enjoy beaches, nightlife, water sports, and local seafood in Goa.",
+    "highlights": ["Baga Beach", "Cruise Dinner", "Fort Aguada", "Water Sports"]
+  },
+  {
+    "id": 2,
+    "destination": "Manali Mountain Trip",
+    "location": "Himachal Pradesh, India",
+    "days": 5,
+    "price": 15499,
+    "rating": 4.8,
+    "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+    "description": "A cool-weather mountain getaway with snow points, valleys, and adventure activities.",
+    "highlights": ["Solang Valley", "Rohtang Pass", "Mall Road", "River Rafting"]
+  },
+  {
+    "id": 3,
+    "destination": "Kerala Backwater Retreat",
+    "location": "Kerala, India",
+    "days": 6,
+    "price": 18999,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80",
+    "description": "Relax with houseboats, greenery, waterfalls, and traditional Kerala cuisine.",
+    "highlights": ["Alleppey", "Munnar", "Tea Gardens", "Houseboat Stay"]
+  },
+  {
+    "id": 4,
+    "destination": "Jaipur Heritage Tour",
+    "location": "Rajasthan, India",
+    "days": 3,
+    "price": 9999,
+    "rating": 4.5,
+    "image": "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=80",
+    "description": "Discover forts, palaces, local markets, and rich culture in the Pink City.",
+    "highlights": ["Amber Fort", "Hawa Mahal", "City Palace", "Local Bazaar"]
+  },
+  {
+    "id": 5,
+    "destination": "Kashmir Paradise Journey",
+    "location": "Srinagar, India",
+    "days": 5,
+    "price": 21499,
+    "rating": 4.9,
+    "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=80",
+    "description": "Experience lakes, gardens, mountains, and unforgettable scenic beauty.",
+    "highlights": ["Dal Lake", "Gulmarg", "Shikara Ride", "Mughal Gardens"]
+  },
+  {
+    "id": 6,
+    "destination": "Ooty Nature Holiday",
+    "location": "Tamil Nadu, India",
+    "days": 4,
+    "price": 11799,
+    "rating": 4.6,
+    "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80",
+    "description": "A peaceful hill-station tour with lakes, gardens, and beautiful viewpoints.",
+    "highlights": ["Botanical Garden", "Ooty Lake", "Doddabetta Peak", "Toy Train"]
+  }
+]

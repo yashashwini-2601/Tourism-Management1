@@ -1,0 +1,13 @@
+{
+  "name": "tourism-management",
+  "version": "1.0.0",
+  "description": "Fresh Tourism Management project with Node.js and Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
